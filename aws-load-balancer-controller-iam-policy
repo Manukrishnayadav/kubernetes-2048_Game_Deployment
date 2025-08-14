@@ -1,0 +1,3 @@
+aws iam create-policy \
+  --policy-name AWSLoadBalancerControllerIAMPolicy \
+  --policy-document file://aws-load-balancer-controller-iam-policy.json
